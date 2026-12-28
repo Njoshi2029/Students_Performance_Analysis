@@ -14,7 +14,7 @@ st.set_page_config(
 # Load trained model
 @st.cache_resource
 def load_model():
-    model_path = Path(_file_).parent / "student_performance_model_v2.pkl"
+    model_path = Path(__file__).parent / "student_performance_model_v2.pkl"
     return joblib.load(model_path)
 
 model = load_model()
