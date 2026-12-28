@@ -94,8 +94,8 @@ if submitted:
     new_student = pd.DataFrame([{
         "Attendance": attendance,
         "Study_Hours": study_hours,
-        "Previous_Marks": previous_marks,
-        "Assignment_Score": assignment_score,
+        "previous_marks": previous_marks,
+        "Assignments_Score": assignments_score,
         "Sleep_Hours": sleep_hours,
         "Revision_Hours": revision_hours,
         "Class_Participation": participation,
