@@ -95,7 +95,7 @@ if submitted:
         "Attendance": attendance,
         "Study_Hours": study_hours,
         "previous_marks": previous_marks,
-        "Assignments_Score": assignments_score,
+        "Assignments_Score": Assignments_Score,
         "Sleep_Hours": sleep_hours,
         "Revision_Hours": revision_hours,
         "Class_Participation": participation,
